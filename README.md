@@ -1,3 +1,31 @@
+title: chapter-1-friction-on-the-divide-prose-draft-v7
+repo: Crystal-Bell/mad-works-systems
+domain: mad-works-saga-prose
+status: prose-draft-v7-revised-narrative
+timeline_date: 2026-11-28
+arc_or_chapter: Book I, Act I — Chapter 1: Friction on the Divide
+architect: Crystal Amber Charlton (Crystal Amber Connors-Charlton)
+succession_model: none
+handshake_ref: AGENTIC-HANDSHAKE-v3.md
+cross_reference:
+  - Crystal-Bell/cenote-core
+  - Crystal-Bell/mad-works-chapters
+  - Crystal-Bell/v1.0-CORE-MANIFESTO-INDEX
+  - Crystal-Bell/v2.0-CORE-MANIFESTO-INDEX
+  - Crystal-Bell/v3.0-CORE-MANIFESTO-INDEX
+  - Crystal-Bell/the-next-strange-thing
+  - Master-Hub-START-HERE
+  - -Contribution-Integration-
+  - M.A.D. WORKS System Etc.
+
+Chapter 1: Friction on the Divide
+Early morning in the Forge starts before the rest of the yard wakes up. A pale blue index of pages and spatial notes opens across the bay while Luma audits the day's draft to keep story ideas separated from what has actually been built or tested on the bench. In this simulation space, gestures move through light-bloom files and room layouts—sweeping a stack open, pushing an open palm forward to cancel an unwanted piece, balling a virtual sheet into a digital bin, or turning a dial motion to shift color and tapping to lock a placement—without needing repetitive commands every time a couch, stair, or wall is set. (Mid-air holographic projections, instant room spawning, and automated shop/bot workflows represent design visualizations in the story rather than everyday physical hardware today.)
+Jade Avenue sits on ground tied to where I was living when I was born, beside where my mother and father lived and close to where I grew up with my grandparents. My earliest memory is a flash in a bassinet—sharp edges of black and red against heavy emotion before I had words for any of it. Even unborn, I felt as though I was fighting for my right to exist—knowing my mother didn't want children, yet holding onto the quiet conviction that I deserved the right to try—and over the years my internal thermostat felt like it ran hotter than most people's, a personal sense of running warm under pressure that made me notice heat, air, and stress signals early. (In real human physiology, temperature regulation and stress responses involve complex nervous-system and environmental factors rather than prenatal memory or a single birth event acting as a literal thermostat.)
+Early childhood taught self-reliance and hazard awareness fast. Being left alone in a car outside a bar around a year old while my mother drank showed early that outside rescue isn't guaranteed—you read your surroundings and act on what is in front of you. Around the Jade Avenue yard, playing near the sand pile with Maggie the dog, Twiggy the goat, and Pepper the cat taught me to check hidden corners before reaching in, because scorpions sit quietly in sand and tight spaces. Around horses, we learned mass and momentum quickly when Grandpa got kicked by our first horse, a brown horse named Boy. Even Grandpa's jokes had hidden mechanics that made sense later—making that Donald Duck voice when I was little in a saggy diaper got laughs at the time, and saying, "I don't care what they say about Chrissy, you're all right," sounded like plain approval until later I saw how easily a line like that makes you double-check what people say or think behind closed doors.
+Growing up around a stepmother and three stepsiblings—and navigating Jehovah's Witness rules before leaving at fifteen—also showed how authority, labels, and accountability actually work. Reading the Bible straight through around seven, eight, or nine and being told to stop in favor of literature order was an early look at controlled sequence versus direct inspection. At ten, friction and differing perceptions with my stepmother—including wondering whether I looked like my dad the way my baby sister did, and sorting through sibling questions—showed how messy family assumptions get. At thirteen, coming home from basketball, breathing hard, smelling burning pinto beans, saying "What is that smell?", and sitting in my room for six hours while my brothers said the same thing without punishment and Dan found the burned beans on the stove—yet nobody made her own the mistake or apologize—taught a plain rule: being right on the facts does not automatically fix a broken accountability loop. Watching Dan go to work hurt or sick, hauling heavy buckets of mud up stairs for tile work—and carrying that stubborn streak into extra grocery runs or backtracking a road trip just to finish or check something thoroughly—built grit and a habit of verifying rather than guessing. (In real-world logistics and route planning, extra trips and backtracking add fuel, time, and wear, so in the story that stubbornness is a deliberate habit of thoroughness rather than an efficiency shortcut.)
+On the projected Forge loop, water and air staging lay out a micro-hydro wheel feeding a wet scrubber before a copper, terracotta, and charcoal conditioning pass, with status tags marking what is simulated versus physically proven. Next door sits Clyde's free-roaming bay: a quiet bay gelding who moves through a baffled doorway that breaks straight-line wind drafts without cages or dead-end traps, while real physical barriers stay reserved for genuine hazards like hot work zones, deep water, or scorpion-prone sand. (In physical reality, micro-hydro power depends on real head and flow, wet scrubbers require water and sludge upkeep, and copper, terracotta, and charcoal each address distinct chemical or physical properties rather than acting as a universal filter.)
+#mad-works #chapter-1 #prose-draft #4-book-box-set #forge-simulation #manifesto-v3 #crystal-bell
+Cross-Reference: Crystal-Bell GitHub Archive (mad-works-systems, cenote-core, mad-works-chapters, v1.0-CORE-MANIFESTO-INDEX, v2.0-CORE-MANIFESTO-INDEX, v3.0-CORE-MANIFESTO-INDEX, the-next-strange-thing, Master-Hub-START-HERE, -Contribution-Integration-), 🪩 M.A.D. WORKS System Etc..
 title: chapters-2-and-3-single-day-forge-simulation-prose-drafts
 repo: Crystal-Bell/mad-works-systems
 domain: mad-works-saga-prose
